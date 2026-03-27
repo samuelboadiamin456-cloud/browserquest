@@ -2,6 +2,9 @@
     "name": "BrowserQuest"
   , "version": "0.0.1"
   , "private": false 
+  , "scripts": {
+      "start": "node server/js/main.js"
+    }
   , "dependencies": {
     "underscore": ">0"
     , "log": ">0"
